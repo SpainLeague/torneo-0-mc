@@ -154,7 +154,7 @@ function makeTeamLink(player,sprites,extraClass=''){
 function renderFinalist(player,sprites){
  const card=document.createElement('article');card.className='finalist';
  const top=document.createElement('div');top.className='finalist-top';
- const tag=document.createElement('span');tag.className='finalist-tag';tag.textContent='Finalista · 1.º / 2.º';
+ const tag=document.createElement('span');tag.className='finalist-tag';tag.textContent=player.position===1?'🏆 Campeón':'🥈 Subcampeón';
  const record=document.createElement('span');record.className='record';record.textContent=player.record;
  top.append(tag,record);
  const name=document.createElement('h2');name.className='player-name';name.textContent=player.name;
@@ -179,7 +179,7 @@ Promise.all([
  if(participants.some(p=>!Array.isArray(p.team)||p.team.length!==6))throw new Error('Hay un equipo que no contiene seis Pokémon.');
  const root=$('content');root.className='';
  root.replaceChildren();
- const note=document.createElement('div');note.className='provisional-note';note.textContent='La final está pendiente. Hohen y David aparecen provisionalmente en los puestos 1.º y 2.º; el orden definitivo se actualizará cuando se conozca el resultado.';
+ const note=document.createElement('div');note.className='provisional-note';note.textContent='Final: Hohen 2-1 David · Hohen, campeón del Torneo 0% Reg MC.';
  root.append(note);
  const finalists=document.createElement('section');finalists.className='finalists';
  participants.slice(0,2).forEach(p=>finalists.append(renderFinalist(p,sprites)));
