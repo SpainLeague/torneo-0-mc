@@ -1,9 +1,9 @@
 {
-  "status": "provisional-final-pending",
+  "status": "final",
   "participants": [
     {
       "position": 1,
-      "provisional": true,
+      "provisional": false,
       "name": "Hohen",
       "record": "8-0",
       "paste": "https://www.vrpastes.com/CNDL8haF",
@@ -26,7 +26,7 @@
     },
     {
       "position": 2,
-      "provisional": true,
+      "provisional": false,
       "name": "David",
       "record": "6-2",
       "paste": "https://www.vrpastes.com/BgTBKZi6",
@@ -377,5 +377,10 @@
         "Wide Lens"
       ]
     }
-  ]
+  ],
+  "final": {
+    "winner": "Hohen",
+    "runnerUp": "David",
+    "score": "2-1"
+  }
 }
